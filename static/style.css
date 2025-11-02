@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f8fa;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    display: inline-block;
+}
+input[type="file"], input[type="text"], button {
+    margin: 10px;
+    padding: 10px;
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Emotion Detection Web App</h2>
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="text" name="name" placeholder="Enter your name" required><br>
+            <input type="file" name="image" accept="image/*" required><br>
+            <button type="submit">Detect Emotion</button>
+        </form>
+    </div>
+</body>
+</html>
